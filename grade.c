@@ -8,16 +8,25 @@ int main(void) {
 
     if (score < 0 || score > 100) {
         printf("だ计禬絛瞅\n");
-    } else if (score >= 90) {
-        printf("单材: A\n");
-    } else if (score >= 80) {
-        printf("单材: B\n");
-    } else if (score >= 70) {
-        printf("单材: C\n");
-    } else if (score >= 60) {
-        printf("单材: D\n");
     } else {
-        printf("单材: F\n");
+        switch (score / 10) {
+            case 10:
+            case 9:
+                printf("单材: A\n");
+                break;
+            case 8:
+                printf("单材: B\n");
+                break;
+            case 7:
+                printf("单材: C\n");
+                break;
+            case 6:
+                printf("单材: D\n");
+                break;
+            default:
+                printf("单材: F\n");
+                break;
+        }
     }
 
     return 0;

@@ -13,7 +13,6 @@ int main(void) {
             case 10:
             case 9:
                 printf("等第: A\n");
-                break;
             case 8:
                 printf("等第: B\n");
                 break;
